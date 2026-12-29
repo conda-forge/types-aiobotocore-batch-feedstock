@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "3.10.0"
+  version: "3.11.0"
 
 package:
   name: types-aiobotocore-batch
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-aiobotocore-batch/types_aiobotocore_batch-${{ version }}.tar.gz
-  sha256: 941f50d9ef1a9947a0d886ed4ac1bfd753bfd0f18741aa5f43cb6302193ab490
+  sha256: 94b37d1490a9f58b3746e95ba901e1c2ab4a29a3c7c047a7606b39ffde973306
 
 build:
   number: 0
